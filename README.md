@@ -17,9 +17,13 @@
 A full-stack decision engine with a GPT-4o conversational layer, Milvus vector RAG, and 3 custom forecasting models served in the dashboard.
 `Next.js` `Django` `GPT-4o` `Milvus` `WebSockets`
 
-**3D Body Measurement & Virtual Try-On: Single Photo to 3D Mesh** _(private repo, happy to walk through it in detail)_
-Converts one 2D photo into a rigged 3D body mesh with accurate anatomical measurements, then fits real-topology garment meshes. Delivered as a real-time REST API with OBJ output.
+**3D Body Measurement: Single Photo to 3D Mesh** _(private repo, happy to walk through it in detail)_
+Converts one 2D photo into a rigged 3D body mesh with accurate anatomical measurements (chest, waist, hips, inseam, shoulder width, sleeve length), then fits real-topology garment meshes to each body. Delivered as a real-time REST API with downloadable OBJ output.
 `PyTorch` `2D-to-3D Reconstruction` `3D Mesh Fitting` `REST API`
+
+**[VTON](https://github.com/AbdullahRaoo/vton-v0): AI Virtual Try-On**
+An AI virtual try-on system that renders how a garment looks on a person from an image.
+`Python` `Deep Learning` `Computer Vision`
 
 **[SkyResQ](https://github.com/AbdullahRaoo/skyresq): Autonomous Search-and-Rescue UAV** · [Ground Station](https://github.com/AbdullahRaoo/sky-resq-dashboard)
 On-device, real-time person detection on a Raspberry Pi (no GPU/cloud), plus a pixel-to-GPS geolocation pipeline. Validated in ArduCopter SITL and Gazebo before flight.
