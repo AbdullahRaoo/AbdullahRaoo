@@ -1,6 +1,6 @@
 # Hi, I'm Abdullah 👋
 
-### AI Engineer — I build LLM, RAG, and computer-vision systems that ship to production.
+### AI Engineer: I build LLM, RAG, and computer-vision systems that ship to production.
 
 4+ years and 120+ delivered projects turning AI from prototype into products people actually use. I work end to end: model, backend, and deployment.
 
@@ -13,23 +13,21 @@
 
 ## 🚀 Featured Projects
 
-**[RentMind](https://github.com/AbdullahRaoo) — LLM Decision Engine (RAG + AI Agent)**
+**[RentMind](https://github.com/AbdullahRaoo/RentMind-AI-for-Landlords): LLM Decision Engine (RAG + AI Agent)**
 A full-stack decision engine with a GPT-4o conversational layer, Milvus vector RAG, and 3 custom forecasting models served in the dashboard.
 `Next.js` `Django` `GPT-4o` `Milvus` `WebSockets`
 
-**[3D Body Measurement & Virtual Try-On](https://github.com/AbdullahRaoo) — Single Photo to 3D Mesh**
+**3D Body Measurement & Virtual Try-On: Single Photo to 3D Mesh** _(private repo, happy to walk through it in detail)_
 Converts one 2D photo into a rigged 3D body mesh with accurate anatomical measurements, then fits real-topology garment meshes. Delivered as a real-time REST API with OBJ output.
 `PyTorch` `2D-to-3D Reconstruction` `3D Mesh Fitting` `REST API`
 
-**[SkyResQ](https://github.com/AbdullahRaoo) — Autonomous Search-and-Rescue UAV**
+**[SkyResQ](https://github.com/AbdullahRaoo/skyresq): Autonomous Search-and-Rescue UAV** · [Ground Station](https://github.com/AbdullahRaoo/sky-resq-dashboard)
 On-device, real-time person detection on a Raspberry Pi (no GPU/cloud), plus a pixel-to-GPS geolocation pipeline. Validated in ArduCopter SITL and Gazebo before flight.
 `YOLO` `ROS 2` `Raspberry Pi` `OpenCV` `ONNX`
 
-**[DebugMe](https://github.com/AbdullahRaoo) — AI Technical Interviewer** · 🏆 3rd Place, IEEE Hackathon
+**[DebugMe](https://github.com/AbdullahRaoo/DebugMe): AI Technical Interviewer** · 🏆 3rd Place, IEEE Hackathon
 A full-stack app that conducts and evaluates coding interviews using LLMs.
 `LLM` `Full-Stack` `Python`
-
-> Replace the links above with each project's real repo URL. Pin these four repos on your profile.
 
 ---
 
