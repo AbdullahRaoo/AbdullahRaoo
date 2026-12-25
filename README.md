@@ -7,7 +7,7 @@
 - 🧠 **AI & LLMs:** AI agents, RAG pipelines, and chatbots with OpenAI, Claude, Gemini, LangChain, and vector databases
 - 👁️ **Computer Vision:** real-time detection, 2D-to-3D reconstruction, and edge inference (YOLO, PyTorch, OpenCV)
 - 🛠️ **Full-Stack & Deployment:** Next.js and Django products, shipped with Docker on Linux
-- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/abdullah-saleem-r/) · abdullahsaleem75911@gmail.com
+- 📫 **Reach me:** [abdullahsaleem.dev](https://abdullahsaleem.dev) · [LinkedIn](https://www.linkedin.com/in/abdullah-saleem-r/) · abdullahsaleem75911@gmail.com
 
 ---
 
